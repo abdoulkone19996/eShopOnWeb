@@ -6,7 +6,7 @@ on: [push, workflow_dispatch]
 #Environment variables https://docs.github.com/en/actions/learn-github-actions/environment-variables
 env:
   RESOURCE-GROUP: rg-eshoponweb-akone
-  LOCATION: candacentral
+  LOCATION: canadacentral
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 705d7708-625f-4524-b0f4-683419a636f6
   WEBAPP-NAME: eshoponweb-webapp-aktrain
